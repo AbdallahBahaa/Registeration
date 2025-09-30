@@ -19,10 +19,7 @@ class UserController extends Controller
             'email' => 'required|email|unique:users',
             'password' => 'required|confirmed|min:6',
             'phone' => 'nullable|string|max:20',
-            'profile_picture' => 'nullable|image|mimes:jpg,jpeg,png|max:2048',], [
-                'profile_picture.image' => 'The file must be an image.',
-                'profile_picture.mimes' => 'Only JPG and PNG formats are allowed.',
-                'profile_picture.max'   => 'The image size must not exceed 2MB.',
+            'profile_picture' => 'nullable|image|mimes:jpg,png|max:2048',
         ]);
 
         if ($request->hasFile('profile_picture')) {

@@ -24,6 +24,9 @@
             <p><img src="{{ asset('storage/'.$user->profile_picture) }}" width="120"></p>
         @endif
         <input type="file" name="profile_picture" class="form-control">
+        @error('profile_picture')
+        <div class="text-danger">The profile picture is greater than 2MB</div>
+    @enderror
     </div>
     <button class="btn btn-success">Update</button>
 </form>

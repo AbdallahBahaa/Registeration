@@ -32,7 +32,7 @@
     <input type="file" class="form-control" name="profile_picture" id="profile_picture">
 
     @error('profile_picture')
-        <div class="alert alert-danger mt-2">{{ $message }}</div>
+        <div class="text-danger">The profile picture is greater than 2MB</div>
     @enderror
     </div>
     <button class="btn btn-success">Register</button>
